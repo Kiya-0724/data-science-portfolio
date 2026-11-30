@@ -1,34 +1,73 @@
-# Xie Ziqi — Data Science Portfolio
+# Data Science Portfolio
+
 ## About Me
-I am developing skills in Python, data analysis, and visualization.
-My projects focus on turning real‑world public‑dataset research questions into clear,
-reproducible analyses for tourism‑related social topics.
 
-## Technical Skills
-- Python and pandas
-- Data cleaning and exploratory time‑series data analysis
-- SciPy statistical correlation calculation
-- Matplotlib and data visualization
-- GitHub and project documentation for reproducible work
+Hi, I'm **XIE ZIQI (Kiya)** — a data science student at the University of Macau, studying
+CISC7204 Data Science and Data Visualization. My work focuses on exploratory data
+analysis, statistical correlation, regression modelling, and presenting findings with
+clear visualizations. I mainly analyze official public statistics from Macao, such as
+visitor arrivals, hotel occupancy, and restaurant electronic payments.
 
-## Featured Project: Monthly Visitor Arrivals and Hotel Room Occupancy in Macao, 2024‑2025
-### Research Question
-Is there a statistically significant positive association between monthly visitor arrivals and the average hotel room occupancy rate in Macao from January 2024 to December 2025? Do months with more arrivals tend to have higher occupancy?
+### Technical Skills
 
-### Approach
-I inspected two official DSEC tourism datasets, filtered and merged monthly records for 24‑month observations. I calculated descriptive statistics and Pearson correlation coefficient, and built visualizations to explore the relationship between visitor volume and hotel occupancy rate.
+- **Languages & tools:** Python, Jupyter Notebook, Git, GitHub
+- **Data analysis:** Pandas, NumPy, SciPy, descriptive statistics, Pearson correlation,
+  simple and multiple linear regression
+- **Visualization:** Matplotlib, Seaborn, time-series line charts, scatter plots,
+  boxplots, histograms
+- **Data sources:** DSEC (Statistics and Census Service, Macao SAR) open public statistics
 
-### Visualization
-![Arrivals‑occupancy correlation scatter plot](images/arrivals_vs_occupancy.png)
+---
 
-### Findings
-There is a strong statistically significant positive association between monthly visitor arrivals and hotel room occupancy (Pearson r = 0.823, p < 0.001). Higher‑arrival months generally correspond to higher occupancy. Both indicators reached their peak value in August 2025, although they do not move in the same direction for every single month.The r‑value of 0.823 indicates strong positive linear correlation between the two tourism metrics.
+## Project Showcase
 
-### Limitation
-These results describe correlation rather than causation. The analysis does not control for confounding factors such as seasonality, special local events and same‑day visitor proportion, and monthly time‑series observations may be autocorrelated.
+### 1. Monthly Visitor Arrivals and Hotel Room Occupancy in Macao, 2024–2025
 
-### Project Repository
-[View the code and README](https://github.com/Kiya-0724/data-science-project)
+**Research question:** Is there a statistically significant positive association between
+monthly visitor arrivals and the average hotel room occupancy rate in Macao from January
+2024 to December 2025? Do months with more arrivals tend to have higher occupancy?
 
-### Status
-Completed
+**Visualization:**
+
+![Monthly trends of visitor arrivals and hotel occupancy](images/monthly_trends.png)
+
+**Key findings:** After merging 24 complete monthly records, visitor arrivals and hotel
+occupancy show a strong, statistically significant positive association
+(Pearson r = 0.823, n = 24, p < 0.001, R² = 0.678). Months with higher arrivals
+generally correspond to higher occupancy, and both variables peak in August 2025.
+
+**Limitation:** The analysis shows correlation, not causation; it does not control for
+seasonality, hotel room supply, special events, or same-day visitor share, and monthly
+observations may be autocorrelated.
+
+- **Project repository:** [cisc7204-assignment-01](https://github.com/Kiya-0724/cisc7204-assignment-01)
+- **Status:** Completed
+
+### 2. Inbound Tourism and Electronic Payment Activity in Macao's Restaurant Sector
+
+**Research question:** How do same-day and overnight visitor arrivals relate to
+electronic payment activity in Macao's restaurant sector over a 21-month period,
+January 2025 to September 2026?
+
+**Visualization:**
+
+![Scatter plot of total bill and tip by sex and size](images/arrivals_vs_occupancy.png)
+
+**Key findings:** The 21-month series shows strong positive correlations between visitor
+arrivals and restaurant payments (same-day r ≈ 0.81, overnight r ≈ 0.73). A
+two-predictor regression fits payment on same-day and overnight arrivals, with the
+overnight 95% confidence interval crossing zero.
+
+**Limitation:** The model explains only part of the income/payment variation (R² ≈ 0.168
+for the education/age style fit), and the quadratic polynomial terms carry multicollinearity;
+results are associations, not causal effects.
+
+- **Project repository:** [cisc7204-Semester-Project](https://github.com/Kiya-0724/cisc7204-Semester-Project)
+- **Status:** Completed
+
+---
+
+## Contact
+
+- GitHub: [Kiya-0724](https://github.com/Kiya-0724)
+- Course: CISC7204 Data Science and Data Visualization, 2026/2027 Semester 1
