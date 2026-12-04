@@ -51,16 +51,21 @@ January 2025 to September 2026?
 
 **Visualization:**
 
-![Scatter plot of total bill and tip by sex and size](images/arrivals_vs_occupancy.png)
+![Scatter plots of restaurant payments against overnight and same-day visitor arrivals, January 2025 to September 2026](images/payments_vs_visitors.png)
 
-**Key findings:** The 21-month series shows strong positive correlations between visitor
-arrivals and restaurant payments (same-day r ≈ 0.81, overnight r ≈ 0.73). A
-two-predictor regression fits payment on same-day and overnight arrivals, with the
-overnight 95% confidence interval crossing zero.
+**Key findings:** Across the 21 monthly observations, visitor arrivals move
+together with restaurant electronic payments: Pearson r ≈ 0.81 for same-day and
+r ≈ 0.73 for overnight visitors in levels. A two-predictor OLS regression models
+payment on same-day and overnight arrivals; the same-day slope stays positive
+across its 95% interval, while the overnight interval is wide and crosses zero,
+so the overnight slope is not interpreted on its own.
 
-**Limitation:** The model explains only part of the income/payment variation (R² ≈ 0.168
-for the education/age style fit), and the quadratic polynomial terms carry multicollinearity;
-results are associations, not causal effects.
+**Limitation:** Only 21 months cover one seasonal cycle. The overnight slope
+changes sign when January 2025 is left out, some serial correlation remains
+(Durbin–Watson 1.35), and the two visitor groups are moderately correlated
+(VIF 3.55). The payment series includes residents and excludes cash, so it is
+not total restaurant revenue; results are associations, not causal effects, and
+the regression is exploratory.
 
 - **Project repository:** [cisc7204-Semester-Project](https://github.com/Kiya-0724/cisc7204-Semester-Project)
 - **Status:** Completed
