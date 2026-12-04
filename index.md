@@ -40,7 +40,8 @@ generally correspond to higher occupancy, and both variables peak in August 2025
 seasonality, hotel room supply, special events, or same-day visitor share, and monthly
 observations may be autocorrelated.
 
-- **Project repository:** [cisc7204-assignment-01](https://github.com/Kiya-0724/cisc7204-assignment-01)
+- **Analysis repository:** [cisc7204-assignment-01](https://github.com/Kiya-0724/cisc7204-assignment-01)
+- **Project proposal (Assignment 02):** [cisc7204-assignment-02](https://github.com/Kiya-0724/cisc7204-assignment-02)
 - **Status:** Completed
 
 ### 2. Inbound Tourism and Electronic Payment Activity in Macao's Restaurant Sector
